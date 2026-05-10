@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Android_robot.svg/200px-Android_robot.svg.png" width="100" alt="Android Logo"/>
-
 # 🤖 Android Dev Mastery Hub 2026
 
 **The most comprehensive, curated study repository for Android development — from zero to production-ready.**
